@@ -85,7 +85,7 @@
    </td>
    <td><strong>고급 제어 가능:</strong> 모듈별 독립된 Error Handler(Ignore, Rollback, Resume 등) 배치 및 내장 포맷팅 함수 제공.
    </td>
-   <td><strong>기본 처리 중심:</strong> Formatter 앱을 별도 액션으로 추가해야 하며, 세밀한 에러 예외처리는 유료 플랜 중심.
+   <td><strong>기본 처리 중심:</strong> 스텝별 Error Handler를 추가하여 에러 발생 시 실행할 대체 모듈 지정 가능.
    </td>
   </tr>
   <tr>
