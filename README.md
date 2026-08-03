@@ -191,20 +191,20 @@
 ### 2.1 워크플로우 아키텍처
 
 ```
-[Trigger: Google Forms (Watch Responses)] \
-       │ \
-       ▼ \
-[Router (Flow Control)] \
- ├── 경로 A Filter: "아트워크 / IP 라이선싱 / 기획 프로젝트" \
- │   ├── [Action A-1: Google AI Gemini (Generate Content)] ──> 1차 답장 초안 생성 \
- │   ├── [Action A-2: Google Sheets (Add a Row)] ───────────> 시트 기록 \
- │   │   └── [Add Error Handler: Discord Webhook (#00-error-log)] \
- │   └── [Action A-3: Discord Webhook (#01-artwork-brief)] ───> 실시간 채널 알림 \
- │ \
- └── 경로 B Filter: "커스텀 하드웨어 / 케이블 제작 요청" \
-     ├── [Action B-1: Google AI Gemini (Generate Content)] ──> 1차 답장 초안 생성 \
-     ├── [Action B-2: Google Sheets (Add a Row)] ───────────> 시트 기록 \
-     │   └── [Add Error Handler: Discord Webhook (#00-error-log)] \
+[Trigger: Google Forms (Watch Responses)]
+       │
+       ▼
+[Router (Flow Control)]
+ ├── 경로 A Filter: "아트워크 / IP 라이선싱 / 기획 프로젝트"
+ │   ├── [Action A-1: Google AI Gemini (Generate Content)] ──> 1차 답장 초안 생성
+ │   ├── [Action A-2: Google Sheets (Add a Row)] ───────────> 시트 기록
+ │   │   └── [Add Error Handler: Discord Webhook (#00-error-log)]
+ │   └── [Action A-3: Discord Webhook (#01-artwork-brief)] ───> 실시간 채널 알림
+ │
+ └── 경로 B Filter: "커스텀 하드웨어 / 케이블 제작 요청"
+     ├── [Action B-1: Google AI Gemini (Generate Content)] ──> 1차 답장 초안 생성
+     ├── [Action B-2: Google Sheets (Add a Row)] ───────────> 시트 기록
+     │   └── [Add Error Handler: Discord Webhook (#00-error-log)]
      └── [Action B-3: Discord Webhook (#02-hardware-order)] ───> 실시간 채널 알림
 ```
 
