@@ -190,6 +190,7 @@
 
 ### 2.1 워크플로우 아키텍처
 
+```
 [Trigger: Google Forms (Watch Responses)] \
        │ \
        ▼ \
@@ -205,6 +206,7 @@
      ├── [Action B-2: Google Sheets (Add a Row)] ───────────> 시트 기록 \
      │   └── [Add Error Handler: Discord Webhook (#00-error-log)] \
      └── [Action B-3: Discord Webhook (#02-hardware-order)] ───> 실시간 채널 알림
+```
 
 
 ### 2.2 모듈별 세부 역할 정의
